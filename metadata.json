@@ -1,0 +1,6 @@
+{
+  "name": "BD Task Manager",
+  "description": "Project Management and Operations Assistant tailored specifically for a high-performing Business Development (BD) Team.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
